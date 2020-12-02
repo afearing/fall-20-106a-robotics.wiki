@@ -8,6 +8,8 @@
   - Tutorial on UV texture mapping in Blender
 - http://wiki.ros.org/aruco_detect
   - Maybe use aruco instead of alvar? better documentation and i know how.
+- http://wiki.ros.org/fiducials
+  - localization using aruco tags
 # steps
 ## Aruco tags
 1. Install aruco detect package (not in use yet)
