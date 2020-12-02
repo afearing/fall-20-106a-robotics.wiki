@@ -12,6 +12,7 @@ Welcome to the fall-20-106a-robotics wiki!
    1. Use lab 5's URDF for Baxter. Can use the one in `~/rethink_ws/src/baxter_common/baxter_description/urdf` or use the one in the package so that it's portable. `arucobaxter_lab5urdf.launch` and `arucobaxter_lab5port.launch` respectively.
 1. `roslaunch arucobaxter_gazebo arucobaxter_lab5port.launch`
 1. next: figure out how to put the tag in the gazebo sim
+  - There might be a way to use Blender to make the tag a .urdf https://github.com/dfki-ric/phobos
 
 1. Follow this guide for how to start Gazebo with a custom world file. IDK how to do gazebo_ros though
    - http://gazebosim.org/tutorials/?tut=import_mesh
