@@ -28,3 +28,4 @@ Welcome to the fall-20-106a-robotics wiki!
 - how to use ros with gazebo and add the tag?
 - install aruco ros package
 - setup worlds with tags, baxter, and humanoid
+- http://gazebosim.org/tutorials/?tut=ros_depth_camera
