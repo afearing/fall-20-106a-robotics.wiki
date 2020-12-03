@@ -1,0 +1,1 @@
+Need to install pyassimp using pip to use the path_planner
