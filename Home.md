@@ -30,3 +30,4 @@ Welcome to the fall-20-106a-robotics wiki!
 - install aruco ros package
 - setup worlds with tags, baxter, and humanoid
 - http://gazebosim.org/tutorials/?tut=ros_depth_camera
+- inverse kinematics: http://wiki.ros.org/trac_ik
