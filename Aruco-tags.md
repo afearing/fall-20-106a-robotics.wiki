@@ -12,8 +12,9 @@
   - localization using aruco tags
 # steps
 ## Aruco tags
-1. Install aruco detect package (not in use yet)
-   - http://wiki.ros.org/aruco_detect
+1. Install aruco detect package
+   - http://wiki.ros.org/fiducials?distro=kinetic
+   - sudo apt-get install ros-kinetic-fiducials
 1. Generate aruco tags
    - https://chev.me/arucogen/
 1. Use Blender to apply texture to 3D object and export to .dae file. You might have to set the axes to align with Gazebo defaults (Gazebo uses a right-hand coordinate system where +Z is up (vertical), +X is forward (into the screen), and +Y is to the left)
