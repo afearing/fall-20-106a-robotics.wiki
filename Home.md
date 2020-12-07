@@ -22,7 +22,7 @@ Welcome to the fall-20-106a-robotics wiki!
 `roslaunch arucobaxter_gazebo arucobaxter.launch`
 - `roslaunch turtlebot_gazebo turtlebot_world.launchworld_file:=$./worlds/room.world` this doesn't seem to work
 ```rosrun gazebo_ros spawn_model -file `rospack find aruco_planning`/src/baxter.urdf -urdf -z 1 -model baxter```
-
+- https://answers.ros.org/question/40627/how-do-i-set-the-inital-pose-of-a-robot-in-gazebo/ commands for spawn location
 # to do
 - figure out roslaunch `.launch` vs `.world`
 - What is a URDF? Xacro is newer. Supposed to be more reusable
