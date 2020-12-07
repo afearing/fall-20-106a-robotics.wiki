@@ -23,6 +23,12 @@ Welcome to the fall-20-106a-robotics wiki!
 - `roslaunch turtlebot_gazebo turtlebot_world.launchworld_file:=$./worlds/room.world` this doesn't seem to work
 ```rosrun gazebo_ros spawn_model -file `rospack find aruco_planning`/src/baxter.urdf -urdf -z 1 -model baxter```
 - https://answers.ros.org/question/40627/how-do-i-set-the-inital-pose-of-a-robot-in-gazebo/ commands for spawn location
+# Sample code
+- https://sites.google.com/berkeley.edu/ee106afinalprojectgroup20/home
+  - https://github.com/lucio183/ee106aJengaBot
+- http://wiki.ros.org/Robots/TIAGo/Tutorials/MoveIt/Pick_place
+
+
 # to do
 - figure out roslaunch `.launch` vs `.world`
 - What is a URDF? Xacro is newer. Supposed to be more reusable
@@ -31,3 +37,5 @@ Welcome to the fall-20-106a-robotics wiki!
 - setup worlds with tags, baxter, and humanoid
 - http://gazebosim.org/tutorials/?tut=ros_depth_camera
 - inverse kinematics: http://wiki.ros.org/trac_ik. is supposed to be more accurate than moveit.
+
+
