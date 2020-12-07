@@ -27,7 +27,7 @@ Welcome to the fall-20-106a-robotics wiki!
 - https://sites.google.com/berkeley.edu/ee106afinalprojectgroup20/home
   - https://github.com/lucio183/ee106aJengaBot
 - http://wiki.ros.org/Robots/TIAGo/Tutorials/MoveIt/Pick_place
-
+- http://patilnabhi.github.io/baxter_two/
 
 # to do
 - figure out roslaunch `.launch` vs `.world`
