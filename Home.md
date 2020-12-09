@@ -29,6 +29,12 @@ Welcome to the fall-20-106a-robotics wiki!
 - http://wiki.ros.org/Robots/TIAGo/Tutorials/MoveIt/Pick_place
 - http://patilnabhi.github.io/baxter_two/
 
+## Baxter head
+nodding doesn't seem to work in the simulation. The camera is pointed pretty much straight down, but ros thinks it's aligned with the head.
+- https://sdk.rethinkrobotics.com/wiki/Head
+- https://sdk.rethinkrobotics.com/wiki/API_Reference#head-joints
+
+
 # to do
 - figure out roslaunch `.launch` vs `.world`
 - What is a URDF? Xacro is newer. Supposed to be more reusable
