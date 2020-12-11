@@ -34,6 +34,8 @@ nodding doesn't seem to work in the simulation. The camera is pointed pretty muc
 - https://sdk.rethinkrobotics.com/wiki/Head
 - https://sdk.rethinkrobotics.com/wiki/API_Reference#head-joints
 
+`catkin_create_pkg [whatever] rospy roscpp std_msgs moveit_msgs geometry_msgs tf2_ros baxter_tools intera_interface fiducial_msgs`
+
 
 # to do
 - figure out roslaunch `.launch` vs `.world`
